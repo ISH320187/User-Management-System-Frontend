@@ -1,0 +1,75 @@
+:host {
+    display: block; 
+    background-color: #f5f7fa;
+    padding: 40px 20px;
+}
+
+
+.update-form {
+    width: 100%;
+    max-width: 500px;       
+    margin: 0 auto;         
+    padding: 25px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    display: block;        
+    box-sizing: border-box;
+}
+
+
+.full-width {
+    width: 100%;
+}
+
+
+.form-actions {
+    text-align: right;
+    margin-top: 20px;
+}
+
+
+button[mat-raised-button] {
+    background-color: #28a745; 
+    color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+button[mat-raised-button]:hover {
+    background-color: #218838;
+}
+
+
+mat-form-field.mat-focused .mat-form-field-ripple {
+    background-color: #28a745; 
+}
+
+
+.success-message {
+    color: #28a745;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+
+.inactive-message {
+    color: #dc3545;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+
+mat-form-field, mat-select, mat-option, button {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+@media screen and (max-width: 520px) {
+    .update-form {
+        width: 100%;
+        padding: 20px;
+    }
+    .form-actions {
+        text-align: center; 
+    }
+}

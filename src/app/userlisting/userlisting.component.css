@@ -1,0 +1,104 @@
+mat-card {
+    width: 95%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+
+
+mat-card-header h2 {
+    color: #1a73e8; 
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin: 0 0 15px 0;
+}
+
+
+.full-width-table {
+    width: 100%;
+}
+
+
+th.mat-header-cell {
+    background-color: #f1f3f6;
+    color: #333;
+    font-weight: 600;
+}
+
+
+td.mat-cell {
+    color: #555;
+    font-weight: 400;
+}
+
+
+tr.mat-row:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+
+button[mat-raised-button] {
+    font-size: 0.85rem;
+    height: 36px;
+    min-width: 80px;
+}
+
+
+button[mat-raised-button][color="primary"] {
+    background-color: #1a73e8;
+    color: #fff;
+    transition: background-color 0.3s;
+}
+
+button[mat-raised-button][color="primary"]:hover {
+    background-color: #1558b0;
+}
+
+
+button[mat-raised-button][color="warn"] {
+    background-color: #dc3545;
+    color: #fff;
+    transition: background-color 0.3s;
+}
+
+button[mat-raised-button][color="warn"]:hover {
+    background-color: #b02a37;
+}
+
+
+.mat-paginator {
+    margin-top: 15px;
+}
+
+.mat-paginator-page-size-label, 
+.mat-paginator-range-label {
+    font-weight: 500;
+    color: #333;
+}
+
+
+@media screen and (max-width: 768px) {
+    mat-card {
+        padding: 15px;
+    }
+    button[mat-raised-button] {
+        font-size: 0.75rem;
+        min-width: 70px;
+    }
+    th.mat-header-cell, td.mat-cell {
+        font-size: 0.85rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .full-width-table {
+        font-size: 0.75rem;
+    }
+    button[mat-raised-button] {
+        height: 32px;
+        min-width: 60px;
+    }
+}

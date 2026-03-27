@@ -1,0 +1,92 @@
+:host {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+    background-color: #f5f7fa; 
+}
+
+
+mat-card {
+    width: 400px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+
+
+mat-card-header h2 {
+    text-align: center;
+    color: #1a73e8;
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+
+.example-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.example-full-width {
+    width: 100%;
+}
+
+
+form div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+
+button[mat-raised-button] {
+    background-color: #1a73e8; 
+    color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+
+button[mat-raised-button]:hover {
+    background-color: #1558b0;
+}
+
+
+a[mat-raised-button] {
+    background-color: #ff6600; 
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+
+a[mat-raised-button]:hover {
+    background-color: #e65c00;
+}
+
+
+mat-form-field.mat-focused .mat-form-field-ripple {
+    background-color: #1a73e8;
+}
+
+
+mat-card, mat-form-field, button, a {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+@media screen and (max-width: 500px) {
+    mat-card {
+        width: 90%;
+        padding: 20px;
+    }
+    form div {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
